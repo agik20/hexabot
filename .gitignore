@@ -1,0 +1,30 @@
+# --- Hexabot Spider ---
+# Keep the repo light: exclude tool-local state, backups, stray artifacts,
+# and third-party research that should not be redistributed.
+
+# KiCad local auto-history (nested .git repo, ~22 MB, 1800+ files)
+circuit-diagram/schematic/.history/
+# KiCad restore-backup snapshots
+circuit-diagram/schematic/_restore_backup_*/
+
+# Stray artifact at repo root, literally named "-layout" (not "/layout")
+-layout
+
+# Backups anywhere
+*.bak
+
+# KiCad live lockfiles (do NOT commit — one per open schematic/board)
+~*.lck
+
+# General temp/swap
+*.orig
+*.swp
+*.tmp
+
+# Empty placeholder dir (git can't track empty dirs)
+image/documentation/
+
+# Third-party publications (research only — do not redistribute)
+reference-paper/
+docs/paper.pdf
+docs/document.pdf
